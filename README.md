@@ -1,16 +1,13 @@
-## Hi there 👋
+## hey, i'm deadpwnex61 👋
 
-<!--
-**deadpwnex61/deadpwnex61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps enthusiast automating infrastructure and CI/CD pipelines. Based in Singapore.
 
-Here are some ideas to get you started:
+- 💬 Ask me about Linux
+- 🛠️ Tinkering with side projects on weekends
+- 🧩 I like small tools that do one thing well
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=deadpwnex61&hide_border=true&theme=rogue" alt="Contribution graph" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deadpwnex61&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=radical" alt="deadpwnex61 GitHub stats" />
+
+<img src="https://img.shields.io/badge/Linux-e3b341?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/Terraform-e3b341?style=for-the-badge&logoColor=white" alt="Terraform" /> <img src="https://img.shields.io/badge/Kubernetes-e3b341?style=for-the-badge&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/GitHub%20Actions-e3b341?style=for-the-badge&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Bash-e3b341?style=for-the-badge&logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/Docker-e3b341?style=for-the-badge&logoColor=white" alt="Docker" />
